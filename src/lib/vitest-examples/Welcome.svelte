@@ -7,4 +7,4 @@
 <h1>{greet(host)}</h1>
 <p>{greet(guest)}</p>
 
-<h1>Hallo</h1>
+<h2>Hallo</h2>
